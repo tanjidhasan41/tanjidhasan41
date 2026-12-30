@@ -13,7 +13,7 @@ name: Tanjid Ibna Akid
 role: Software QA Automation Engineer
 company: meldCX
 location: Dhaka, Bangladesh
-focus: [Web Automation, Mobile Automation, Debugging]
+focus: [Web Testing, Mobile Testing, API Testing, Debugging]
 exploring: AI tools to speed up test development
 status: ONLINE 🟢
 ~~~
