@@ -53,7 +53,7 @@ status: ONLINE 🟢
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-00f7ff?style=for-the-badge)](https://www.linkedin.com/in/tanjidhasan41)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tanjidhasan41)
 [![Email](https://img.shields.io/badge/Email-302b63?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanjidhasan41@gmail.com)
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00f7ff,50:302b63,100:0f0c29&height=120&section=footer)
